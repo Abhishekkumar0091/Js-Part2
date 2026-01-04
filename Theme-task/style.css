@@ -1,0 +1,52 @@
+/* Base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Light Theme */
+body.light {
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+/* Dark Theme */
+body.dark {
+    background-color: #121212;
+    color: #f1f1f1;
+}
+
+/* Container */
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Button */
+button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    background: #007bff;
+    color: white;
+}
+
+/* Button hover */
+button:hover {
+    opacity: 0.85;
+}
+
+/* Dark theme button color */
+body.dark button {
+    background: #ff9800;
+}
